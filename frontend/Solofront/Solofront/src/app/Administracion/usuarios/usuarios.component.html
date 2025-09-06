@@ -1,0 +1,9 @@
+<h2>Login</h2>
+<form (ngSubmit)="onSubmitLogin()">
+  <input [(ngModel)]="email" name="email" placeholder="Correo" required />
+  <input [(ngModel)]="password" type="password" name="password" placeholder="Contraseña" required />
+  <button type="submit">Ingresar</button>
+</form>
+
+<button (click)="onLogout()">Cerrar sesión</button>
+<button (click)="checkSession()">Verificar sesión</button>
